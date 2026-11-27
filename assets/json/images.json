@@ -1,0 +1,10 @@
+getBingImages([
+    "/th?id=OHR.RFHilo_ROW7802013714_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "/th?id=OHR.SunsetPoint_ROW8066208115_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "/th?id=OHR.CairngormsSquirrel_ROW7336059810_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "/th?id=OHR.FibonacciFern_ROW6425813382_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "/th?id=OHR.GreenIceberg_ROW6926688504_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "/th?id=OHR.RedNice_ROW6800043418_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "/th?id=OHR.Megaptera_ROW6602236016_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "/th?id=OHR.MelbourneRedwoods_ROW6372871248_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp"
+])
