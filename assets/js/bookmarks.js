@@ -259,7 +259,7 @@
       heading.textContent = name + ' · ' + items.length;
       list.appendChild(heading);
 
-      items.forEach(function (item) {
+      items.forEach(function (item, index) {
         var li = document.createElement('li');
 
         var label = document.createElement('span');
@@ -269,6 +269,14 @@
 
         var actions = document.createElement('span');
         actions.className = 'bm-actions';
+        var moveUp = makeActionButton('↑', 'move-up', item.id);
+        var moveDown = makeActionButton('↓', 'move-down', item.id);
+        moveUp.disabled = index === 0;
+        moveDown.disabled = index === items.length - 1;
+        moveUp.title = '上移';
+        moveDown.title = '下移';
+        actions.appendChild(moveUp);
+        actions.appendChild(moveDown);
         actions.appendChild(makeActionButton('编辑', 'edit', item.id));
         actions.appendChild(makeActionButton('删除', 'delete', item.id));
 
@@ -578,6 +586,20 @@
     var id = button.dataset.id;
     var item = bookmarks.find(function (bookmark) { return bookmark.id === id; });
     if (!item) return;
+
+    if (button.dataset.action === 'move-up' || button.dataset.action === 'move-down') {
+      var direction = button.dataset.action === 'move-up' ? 'up' : 'down';
+      setStatus('排序中...');
+      api('/api/bookmarks/' + encodeURIComponent(id) + '/move', { method: 'POST', body: { direction: direction } })
+        .then(function () {
+          setStatus('标签顺序已更新');
+          return loadData();
+        })
+        .catch(function (err) {
+          setStatus(err.message);
+        });
+      return;
+    }
 
     if (button.dataset.action === 'edit') {
       openBookmarkModal(item);

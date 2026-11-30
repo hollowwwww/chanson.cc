@@ -513,6 +513,37 @@ function handleApi(req, res, pathname, query) {
     return;
   }
 
+  var bookmarkMoveMatch = /^\/api\/bookmarks\/([^/]+)\/move$/.exec(pathname);
+  if (bookmarkMoveMatch && method === 'POST') {
+    readBody(req).then(function (body) {
+      var id = bookmarkMoveMatch[1];
+      var direction = body.direction;
+      if (direction !== 'up' && direction !== 'down') throw new Error('排序方向错误');
+      var list = readBookmarks();
+      var index = list.findIndex(function (item) { return item.id === id; });
+      if (index === -1) throw new Error('书签不存在');
+      var category = list[index].category || 'default';
+      var sameGroup = [];
+      list.forEach(function (item, itemIndex) {
+        if ((item.category || 'default') === category) sameGroup.push(itemIndex);
+      });
+      var position = sameGroup.indexOf(index);
+      var targetPosition = direction === 'up' ? position - 1 : position + 1;
+      if (targetPosition < 0 || targetPosition >= sameGroup.length) return list;
+      var targetIndex = sameGroup[targetPosition];
+      var current = list[index];
+      list[index] = list[targetIndex];
+      list[targetIndex] = current;
+      writeBookmarks(list);
+      return list;
+    }).then(function (list) {
+      sendJSON(res, 200, { ok: true, bookmarks: list });
+    }).catch(function (e) {
+      sendJSON(res, 400, { ok: false, error: e.message });
+    });
+    return;
+  }
+
   var editMatch = /^\/api\/bookmarks\/([^/]+)$/.exec(pathname);
   if (editMatch) {
     var id = editMatch[1];
