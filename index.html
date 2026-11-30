@@ -39,17 +39,40 @@
                     <strong>-「諺語」</strong>
                 </p>
 
-                <nav class="nav iUp" aria-label="主要導航" style="--d:.84s">
+                <nav id="nav" class="nav iUp" aria-label="主要導航" style="--d:.84s">
                     <a class="nav-btn" href="https://www.winelife.top/" target="_blank" rel="noopener">博客</a>
                     <a class="nav-btn" href="https://www.winelife.top/BeatPage/" target="_blank" rel="noopener">音乐</a>
                     <a class="nav-btn" href="https://github.com/hollowwwww" target="_blank" rel="noopener">Github</a>
                     <a class="nav-btn" href="mailto:my@cjbthuglife.com">邮件</a>
                 </nav>
+
+                <div id="bookmark-admin" class="bookmark-admin iUp" style="--d:.96s">
+                    <div class="admin-bar">
+                        <button type="button" id="admin-toggle" class="admin-btn" aria-expanded="false">管理书签</button>
+                        <span id="admin-status" class="admin-status" role="status" aria-live="polite"></span>
+                    </div>
+                    <div id="admin-panel" class="admin-panel" hidden>
+                        <form id="login-form" class="admin-form">
+                            <input id="login-password" type="password" placeholder="管理密码" autocomplete="current-password" aria-label="管理密码" required />
+                            <button type="submit" class="admin-btn primary">验证</button>
+                        </form>
+                        <form id="bookmark-form" class="admin-form" hidden>
+                            <input id="bookmark-title" type="text" placeholder="名称" maxlength="24" aria-label="书签名称" required />
+                            <input id="bookmark-url" type="url" placeholder="https://..." aria-label="书签链接" required />
+                            <input id="bookmark-icon" type="text" placeholder="图标(可选)" maxlength="8" aria-label="书签图标" />
+                            <button type="submit" class="admin-btn primary" id="bookmark-submit">添加</button>
+                            <button type="button" class="admin-btn" id="bookmark-cancel" hidden>取消</button>
+                        </form>
+                        <ul id="bookmark-list" class="bookmark-list"></ul>
+                        <button type="button" id="logout-btn" class="admin-btn" hidden>退出管理</button>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
     <script type="text/javascript" src="assets/js/main.js"></script>
+    <script type="text/javascript" src="assets/js/bookmarks.js"></script>
     <script type="text/javascript" src="assets/json/images.json?cb=getBingImages"></script>
 </body>
 

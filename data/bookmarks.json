@@ -1,0 +1,32 @@
+[
+  {
+    "id": "default-blog",
+    "title": "博客",
+    "url": "https://www.winelife.top/",
+    "icon": ""
+  },
+  {
+    "id": "default-music",
+    "title": "音乐",
+    "url": "https://www.winelife.top/BeatPage/",
+    "icon": ""
+  },
+  {
+    "id": "default-github",
+    "title": "Github",
+    "url": "https://github.com/hollowwwww",
+    "icon": ""
+  },
+  {
+    "id": "default-mail",
+    "title": "邮件",
+    "url": "mailto:my@cjbthuglife.com",
+    "icon": ""
+  },
+  {
+    "title": "npm",
+    "url": "https://www.npmjs.com",
+    "icon": "",
+    "id": "mx2zxks36828b9"
+  }
+]
