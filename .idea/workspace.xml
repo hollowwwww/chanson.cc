@@ -4,11 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3782a555-b062-42bf-b423-cb22c58147d7" name="更改" comment="add">
-      <change afterPath="$PROJECT_DIR$/assets/js/bookmarks.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/bookmarks.json" afterDir="false" />
+    <list default="true" id="3782a555-b062-42bf-b423-cb22c58147d7" name="更改" comment="已部署至chanson.cc">
+      <change afterPath="$PROJECT_DIR$/data/categories.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/assets/css/vno.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/css/vno.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/bookmarks.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/js/bookmarks.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/bookmarks.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/bookmarks.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/server.js" afterDir="false" />
     </list>
@@ -34,23 +35,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.6709608120086021" />
-      <entry key="MS500" value="3.3690812680541633" />
-      <entry key="S2" value="5.418609081950244" />
-      <entry key="S5" value="6.27312328665442" />
-      <entry key="S10" value="6.618709097083593" />
-      <entry key="S30" value="6.972117183007389" />
-      <entry key="S60" value="7.825927320074966" />
-      <entry key="M2" value="10.6570140350039" />
-      <entry key="M5" value="17.417183552265357" />
-      <entry key="M10" value="23.618711051145116" />
-      <entry key="M15" value="27.20676713975255" />
-      <entry key="M30" value="32.33868870644507" />
-      <entry key="H1" value="35.76866988246101" />
-      <entry key="H2" value="37.770932473286784" />
-      <entry key="H4" value="38.855257832162245" />
-      <entry key="D1" value="39.80484582332295" />
-      <entry key="W1" value="39.97201169488921" />
+      <entry key="MS100" value="1.009420380230484" />
+      <entry key="MS500" value="1.417387911280095" />
+      <entry key="S2" value="2.5518972886587483" />
+      <entry key="S5" value="4.872908918100279" />
+      <entry key="S10" value="7.9283226064610215" />
+      <entry key="S30" value="12.434442822247755" />
+      <entry key="S60" value="14.765179957647728" />
+      <entry key="M2" value="18.331459880531064" />
+      <entry key="M5" value="25.625985806164856" />
+      <entry key="M10" value="32.105154888406496" />
+      <entry key="M15" value="35.81908977362168" />
+      <entry key="M30" value="41.11249971377712" />
+      <entry key="H1" value="44.64477182558084" />
+      <entry key="H2" value="46.70583066766307" />
+      <entry key="H4" value="47.821853269425766" />
+      <entry key="D1" value="48.799153799796755" />
+      <entry key="W1" value="48.97119541524321" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -72,23 +73,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6291995969294506" />
-      <entry key="MS500" value="3.3190164923121364" />
-      <entry key="S2" value="5.396208539614093" />
-      <entry key="S5" value="6.26282422170572" />
-      <entry key="S10" value="6.6133023087661575" />
-      <entry key="S30" value="6.9702209247198725" />
-      <entry key="S60" value="7.824591413456945" />
-      <entry key="M2" value="10.65523217551697" />
-      <entry key="M5" value="17.415039027900953" />
-      <entry key="M10" value="23.616670688379607" />
-      <entry key="M15" value="27.20494363052975" />
-      <entry key="M30" value="32.33740528091997" />
-      <entry key="H1" value="35.76789423367464" />
-      <entry key="H2" value="37.770504157763824" />
-      <entry key="H4" value="38.85503252392289" />
-      <entry key="D1" value="39.80480662795344" />
-      <entry key="W1" value="39.97200605398827" />
+      <entry key="MS100" value="0.9816915802016707" />
+      <entry key="MS500" value="1.4084334606828655" />
+      <entry key="S2" value="2.5474474851099185" />
+      <entry key="S5" value="4.8687112790445" />
+      <entry key="S10" value="7.924308060768359" />
+      <entry key="S30" value="12.432091237165876" />
+      <entry key="S60" value="14.763496292014635" />
+      <entry key="M2" value="18.32953451217807" />
+      <entry key="M5" value="25.623795206431442" />
+      <entry key="M10" value="32.10308929326686" />
+      <entry key="M15" value="35.81724670101834" />
+      <entry key="M30" value="41.1112031261706" />
+      <entry key="H1" value="44.64398800972097" />
+      <entry key="H2" value="46.705397726216034" />
+      <entry key="H4" value="47.82162548970358" />
+      <entry key="D1" value="48.7991141682896" />
+      <entry key="W1" value="48.971189711412954" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -138,7 +139,7 @@
       <option name="presentableId" value="Default" />
       <updated>1795770787212</updated>
       <workItem from="1795770788216" duration="1539000" />
-      <workItem from="1796009334583" duration="5571000" />
+      <workItem from="1796009334583" duration="11703000" />
     </task>
     <task id="LOCAL-00001" summary="add">
       <option name="closed" value="true" />
@@ -156,7 +157,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796009377036</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="已部署至chanson.cc">
+      <option name="closed" value="true" />
+      <created>1796047372416</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796047372416</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -164,6 +173,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="add" />
-    <option name="LAST_COMMIT_MESSAGE" value="add" />
+    <MESSAGE value="已部署至chanson.cc" />
+    <option name="LAST_COMMIT_MESSAGE" value="已部署至chanson.cc" />
   </component>
 </project>

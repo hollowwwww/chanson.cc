@@ -40,15 +40,12 @@
                 </p>
 
                 <nav id="nav" class="nav iUp" aria-label="主要導航" style="--d:.84s">
-                    <a class="nav-btn" href="https://www.winelife.top/" target="_blank" rel="noopener">博客</a>
-                    <a class="nav-btn" href="https://www.winelife.top/BeatPage/" target="_blank" rel="noopener">音乐</a>
-                    <a class="nav-btn" href="https://github.com/hollowwwww" target="_blank" rel="noopener">Github</a>
-                    <a class="nav-btn" href="mailto:my@cjbthuglife.com">邮件</a>
+                    <div class="nav-loading">导航加载中…</div>
                 </nav>
 
                 <div id="bookmark-admin" class="bookmark-admin iUp" style="--d:.96s">
                     <div class="admin-bar">
-                        <button type="button" id="admin-toggle" class="admin-btn" aria-expanded="false">管理书签</button>
+                        <button type="button" id="admin-toggle" class="admin-btn" aria-expanded="false">管理导航</button>
                         <span id="admin-status" class="admin-status" role="status" aria-live="polite"></span>
                     </div>
                     <div id="admin-panel" class="admin-panel" hidden>
@@ -56,20 +53,50 @@
                             <input id="login-password" type="password" placeholder="管理密码" autocomplete="current-password" aria-label="管理密码" required />
                             <button type="submit" class="admin-btn primary">验证</button>
                         </form>
-                        <form id="bookmark-form" class="admin-form" hidden>
-                            <input id="bookmark-title" type="text" placeholder="名称" maxlength="24" aria-label="书签名称" required />
-                            <input id="bookmark-url" type="url" placeholder="https://..." aria-label="书签链接" required />
-                            <input id="bookmark-icon" type="text" placeholder="图标(可选)" maxlength="8" aria-label="书签图标" />
-                            <button type="submit" class="admin-btn primary" id="bookmark-submit">添加</button>
-                            <button type="button" class="admin-btn" id="bookmark-cancel" hidden>取消</button>
-                        </form>
-                        <ul id="bookmark-list" class="bookmark-list"></ul>
+                        <button type="button" id="bookmark-add" class="admin-btn primary" hidden>添加标签</button>
+                        <div class="admin-section">
+                            <h2 class="admin-section-title">分类管理</h2>
+                            <form id="category-form" class="admin-form category-form" hidden>
+                                <input id="category-name" type="text" placeholder="分类名称" maxlength="12" aria-label="分类名称" required />
+                                <button type="submit" class="admin-btn primary" id="category-submit">添加分类</button>
+                                <button type="button" class="admin-btn" id="category-cancel" hidden>取消</button>
+                            </form>
+                            <ul id="category-list" class="category-list" hidden></ul>
+                        </div>
+                        <div class="admin-section">
+                            <h2 class="admin-section-title">书签列表</h2>
+                            <ul id="bookmark-list" class="bookmark-list"></ul>
+                        </div>
                         <button type="button" id="logout-btn" class="admin-btn" hidden>退出管理</button>
                     </div>
                 </div>
             </div>
         </section>
     </main>
+
+    <div id="bookmark-modal" class="modal" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookmark-modal-title">
+            <div class="modal-header">
+                <h2 id="bookmark-modal-title" class="modal-title">添加标签</h2>
+                <button type="button" id="bookmark-modal-close" class="modal-close" aria-label="关闭弹窗">×</button>
+            </div>
+            <form id="bookmark-form" class="admin-form modal-form">
+                <input id="bookmark-title" type="text" placeholder="名称" maxlength="24" aria-label="标签名称" required />
+                <input id="bookmark-url" type="url" placeholder="https://..." aria-label="标签链接" required />
+                <input id="bookmark-icon" type="hidden" />
+                <select id="bookmark-category" aria-label="标签分类"></select>
+                <div id="icon-preview" class="icon-preview" hidden>
+                    <img id="icon-preview-img" alt="" />
+                    <span>已自动获取图标</span>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="admin-btn" id="bookmark-cancel">取消</button>
+                    <button type="submit" class="admin-btn primary" id="bookmark-submit">添加</button>
+                </div>
+            </form>
+        </section>
+    </div>
 
     <script type="text/javascript" src="assets/js/main.js"></script>
     <script type="text/javascript" src="assets/js/bookmarks.js"></script>

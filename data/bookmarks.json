@@ -1,32 +1,107 @@
 [
   {
-    "id": "default-blog",
     "title": "博客",
     "url": "https://www.winelife.top/",
-    "icon": ""
+    "icon": "https://winelife.top/img/cs.png",
+    "category": "default",
+    "id": "default-blog"
   },
   {
-    "id": "default-music",
     "title": "音乐",
     "url": "https://www.winelife.top/BeatPage/",
-    "icon": ""
+    "icon": "https://winelife.top/BeatPage/favicon.svg",
+    "category": "mx3g1hbz02254f",
+    "id": "default-music"
   },
   {
-    "id": "default-github",
     "title": "Github",
     "url": "https://github.com/hollowwwww",
-    "icon": ""
-  },
-  {
-    "id": "default-mail",
-    "title": "邮件",
-    "url": "mailto:my@cjbthuglife.com",
-    "icon": ""
+    "icon": "https://github.githubassets.com/favicons/favicon.png",
+    "category": "mx3ci6p3dbc06e",
+    "id": "default-github"
   },
   {
     "title": "npm",
-    "url": "https://www.npmjs.com",
-    "icon": "",
+    "url": "https://www.npmjs.com/settings/winelife/staged-packages",
+    "icon": "https://favicon.im/npmjs.com",
+    "category": "mx3ci6p3dbc06e",
     "id": "mx2zxks36828b9"
+  },
+  {
+    "title": "vercel",
+    "url": "https://vercel.com/chanson2",
+    "icon": "https://vercel.com/favicon.ico",
+    "category": "mx3ci6p3dbc06e",
+    "id": "mx3fou1k6f4929"
+  },
+  {
+    "title": "TMDB",
+    "url": "https://www.themoviedb.org/",
+    "icon": "https://www.themoviedb.org/favicon.ico",
+    "category": "mx3g1hbz02254f",
+    "id": "mx3fq2u344fb61"
+  },
+  {
+    "title": "Notion",
+    "url": "https://app.notion.com/p/winelife/45fc003ba8c846318dd1422f71f67925",
+    "icon": "https://app.notion.com/images/logo-ios.png",
+    "category": "default",
+    "id": "mx3fze9c75b4ae"
+  },
+  {
+    "title": "instagram",
+    "url": "https://www.instagram.com/",
+    "icon": "https://favicon.im/instagram.com",
+    "category": "mx3g1hbz02254f",
+    "id": "mx3g1r070ba8f2"
+  },
+  {
+    "title": "youtube",
+    "url": "https://www.youtube.com/",
+    "icon": "https://favicon.im/youtube.com",
+    "category": "mx3g1hbz02254f",
+    "id": "mx3g35nuc27c9e"
+  },
+  {
+    "title": "pexels",
+    "url": "https://www.pexels.com/",
+    "icon": "https://favicon.im/pexels.com",
+    "category": "mx3g1hbz02254f",
+    "id": "mx3gvzsma5312b"
+  },
+  {
+    "title": "JSON格式化",
+    "url": "https://openreplay.com/zh/tools/json-formatter/",
+    "icon": "https://openreplay.com/favicons/apple-touch-icon.png",
+    "category": "mx3ci6p3dbc06e",
+    "id": "mx3gxazi8b9f2b"
+  },
+  {
+    "title": "NO视频",
+    "url": "https://www.novipnoad.net/",
+    "icon": "https://www.novipnoad.net/favicon.ico",
+    "category": "mx3g1hbz02254f",
+    "id": "mx3h27cd702bc9"
+  },
+  {
+    "title": "Google翻译",
+    "url": "https://translate.google.com/?hl=zh-CN&tab=TT&sl=auto&tl=zh-CN&op=translate",
+    "icon": "https://favicon.im/translate.google.com",
+    "category": "default",
+    "id": "mx3h361w251a39"
+  },
+  {
+    "title": "知轩藏书",
+    "url": "https://zxcs.zip/",
+    "icon": "https://zxcs.zip/favicon.ico",
+    "category": "mx3h3tjsf4e2bd",
+    "id": "mx3h3ogbabfc92"
+  },
+  {
+    "title": "SeedHub",
+    "url": "https://www.seedhub.cc/categories/1/movies/",
+    "icon": "https://favicon.im/seedhub.cc",
+    "category": "mx3g1hbz02254f",
+    "id": "mx3h4s642c176d"
   }
 ]
