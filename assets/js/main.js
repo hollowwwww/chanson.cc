@@ -73,6 +73,8 @@ window.addEventListener('load', function () {
   document.querySelectorAll('.iUp').forEach(function (el) {
     el.classList.add('up');
   });
+  var footerYear = document.getElementById('footer-year');
+  if (footerYear) footerYear.textContent = new Date().getFullYear();
   getHitokoto();
   initLiquidGlass();
 });
